@@ -58,8 +58,6 @@ ecommerce-sql-analysis/
 ├── README.md
 ├── sql/
 │   └── ecommerce_analysis.sql       # all 9 queries, commented by problem
-├── docs/
-│   └── project_guide.docx           # project build guide & notes
 └── presentation/
     └── ecommerce_analytics_presentation.pptx   # findings & recommendations deck
 ```
